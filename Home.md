@@ -1,6 +1,7 @@
 # Mortal Vessel
 
-[Print.pdf](https://github.com/user-attachments/files/19197671/Print.pdf)
+[Print.pdf](https://github.com/user-attachments/files/19197683/Print.pdf)
+
 
 ## Overview
 Mortal Vessel is a top-down 2D roguelike action-RPG set on the chaotic, fungi-infested planet Mykor-Hizah. Play as a mysterious sword - the soul of an amnesiac god - that possesses mortal vessels to navigate the dangerous Fungi Forests and uncover your forgotten past.
